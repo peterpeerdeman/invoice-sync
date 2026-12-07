@@ -1,0 +1,19 @@
+{
+  "groups": {
+    "Office": ["office", "rent"],
+    "IT & software": ["hosting", "domains", "software"],
+    "Hardware": ["hardware"],
+    "Travel": ["travel"],
+    "Insurance": ["insurance"],
+    "Salary": ["salary", "allowance"]
+  },
+  "vat": {
+    "default": 21,
+    "categories": {
+      "insurance": 0,
+      "travel": 9,
+      "salary": 0,
+      "allowance": 0
+    }
+  }
+}
